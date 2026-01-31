@@ -1,0 +1,69 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "companyId": 1,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 90000,
+      "skills": ["React", "JavaScript"],
+      "postedDate": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "title": "Senior React Developer",
+      "companyId": 2,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 150000,
+      "skills": ["React", "TypeScript"],
+      "postedDate": "2024-01-08"
+    },
+    {
+      "id": 3,
+      "title": "Backend Developer",
+      "companyId": 3,
+      "location": "Hybrid",
+      "jobType": "Hybrid",
+      "salary": 110000,
+      "skills": ["Node.js"],
+      "postedDate": "2024-01-05"
+    },
+    {
+      "id": 4,
+      "title": "Full Stack Developer",
+      "companyId": 1,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 120000,
+      "skills": ["React", "Node.js"],
+      "postedDate": "2024-01-02"
+    },
+    {
+      "id": 5,
+      "title": "UI Engineer",
+      "companyId": 2,
+      "location": "Onsite",
+      "jobType": "Onsite",
+      "salary": 85000,
+      "skills": ["HTML", "CSS", "React"],
+      "postedDate": "2023-12-28"
+    },
+    {
+      "id": 6,
+      "title": "Junior Frontend Developer",
+      "companyId": 3,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 70000,
+      "skills": ["JavaScript", "React"],
+      "postedDate": "2023-12-20"
+    }
+  ],
+  "companies": [
+    { "id": 1, "name": "Tech Solutions" },
+    { "id": 2, "name": "InnovateX" },
+    { "id": 3, "name": "Cloudify" }
+  ]
+}
